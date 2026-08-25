@@ -4,6 +4,12 @@ dist
 .DS_Store
 pseudocodice_esportato.c
 .env
+
+# Build artifacts
+*.tsbuildinfo
+
+# Test / tooling output
+.playwright-mcp/
 # Local env overrides (Vite). `.env.example` is committed on purpose; real values never are.
 .env.local
 .env.*.local
